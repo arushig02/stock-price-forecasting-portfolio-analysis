@@ -1,0 +1,33 @@
+# Stock Price Forecasting and Portfolio Analysis
+
+A Python-based project applying time-series econometric techniques and machine learning models to stock price forecasting and portfolio analysis across 10 Indian companies.
+
+## Project Overview
+
+The project explores stock market prediction through three modelling approaches:
+
+- SARIMAX: Time-series modelling for stock price forecasting.
+- Support Vector Regression (SVR): Predicting stock prices using market indicators.
+- Support Vector Classification (SVC): Classifying stock market buying signals.
+
+## Portfolio Analysis
+
+Constructed an equally weighted portfolio across 10 Indian companies and compared its cumulative returns against the Nifty 50 benchmark.
+
+## Methodology
+
+- Historical stock price data analysis
+- Data preparation and feature engineering
+- Model training and testing
+- Actual vs. predicted price comparison
+- Portfolio return analysis
+
+## Technologies Used
+
+- Python
+- Pandas and NumPy
+- Statsmodels
+- Scikit-learn
+- Matplotlib
+
+
